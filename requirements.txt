@@ -1,0 +1,14 @@
+# === 离线可跑模块所需（沙箱环境即可安装并验证）===
+numpy>=1.26
+scikit-learn>=1.3
+PyYAML>=6.0
+
+# === 测试 ===
+pytest>=8.0
+
+# === 实机 / 感知 / 采集所需（需 Windows + MuMu 真机环境，按需安装）===
+# airtest-mobileauto>=2.2.0.1
+# opencv-python>=4.8.0
+# pynput>=1.7.6
+# pandas>=2.0.0
+# ultralytics>=8.0.0        # 视觉检测路线（可选）

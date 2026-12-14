@@ -1,0 +1,8 @@
+# 触控关键点（屏幕百分比坐标 [x, y]），TODO 用 calibrate.py 实测填写（对应交接文档 7）
+
+joystick_center: [0.18, 0.72]
+skill_1: [0.82, 0.78]
+skill_2: [0.90, 0.62]
+skill_3: [0.93, 0.45]
+attack:  [0.88, 0.88]
+recall:  [0.06, 0.90]

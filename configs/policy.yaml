@@ -1,0 +1,9 @@
+# 可搜索参数（CEM 只改这个文件，对应交接文档 7 & 9.2）
+# 每个参数含当前值 value 与搜索区间 [min, max]，CEMOptimizer 直接消费该结构。
+
+engage_hp:    {value: 0.60, min: 0.30, max: 0.90}
+retreat_hp:   {value: 0.25, min: 0.10, max: 0.45}
+skill_dist:   {value: 500,  min: 250,  max: 800}
+lead_time:    {value: 0.30, min: 0.05, max: 0.60}
+tower_safe:   {value: 850,  min: 600,  max: 1200}
+recall_hp:    {value: 0.25, min: 0.15, max: 0.40}

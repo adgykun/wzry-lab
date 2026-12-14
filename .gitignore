@@ -1,0 +1,20 @@
+# 数据（不进 git）
+data/*
+!data/.gitkeep
+*.jpg
+*.png
+*.npz
+*.mp4
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# 例外：模板图和小模型要进版本控制
+!configs/templates/*.png
+!weights/*.pkl
+!weights/*.onnx

@@ -1,0 +1,10 @@
+# 设备与通路配置（对应交接文档 7）
+# 所有值均需在真机上用 bench_latency.py / calibrate.py 实测确认，禁止凭记忆写死。
+
+adb_host: 127.0.0.1
+adb_port: 16384            # TODO 实测确认，多开按 +32 递增（0号16384 / 1号16416）
+resolution: [1920, 1080]   # 或 [960, 540]
+cap_method: JAVACAP        # MuMu12 上 minicap 不可用；失败降级 Yosemite.apk 1.1.0.302
+touch_method: MAXTOUCH     # 失败依次退 ADBTOUCH
+ori_method: ADBORI         # 黑屏/方向异常时启用
+decision_hz: 10            # 10Hz 决策足够（绝悟 1v1 动作间隔 133ms）
